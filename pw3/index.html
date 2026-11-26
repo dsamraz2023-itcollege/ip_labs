@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Trivia — Company Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка сайту з навігаційним меню -->
+  <header class="site-header">
+    <nav aria-label="Main navigation">
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#trivia">Trivia</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#scores">Scores</a></li>
+        <li><a href="#subscribe">Subscribe</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Основний вміст сторінки -->
+  <main class="container">
+
+    <!-- Розділ Home -->
+    <section id="home" class="section-home">
+      <h1>World Trivia</h1>
+      <p>
+        Welcome to World Trivia — an international intellectual platform created for curious minds,
+        quiz enthusiasts, and lifelong learners. Explore fascinating facts from science, history,
+        geography, and technology, compete in daily challenges, and track global leaderboard results.
+      </p>
+    </section>
+
+    <!-- Розділ Trivia -->
+    <section id="trivia" class="section-trivia">
+      <h2>Featured Trivia</h2>
+
+      <article class="trivia-item">
+        <img
+          src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='100' viewBox='0 0 150 100'%3E%3Crect width='150' height='100' fill='%23065463'/%3E%3Ccircle cx='75' cy='50' r='30' fill='%23f4f4f4'/%3E%3Ctext x='75' y='55' font-family='Arial' font-size='14' fill='%23065463' text-anchor='middle'%3ESCIENCE%3C/text%3E%3C/svg%3E"
+          alt="Illustration representing Space and Science trivia"
+          class="trivia-img"
+        >
+        <div>
+          <h3>Space &amp; Astronomy</h3>
+          <p>
+            A single day on Venus lasts longer than its entire year: Venus takes 243 Earth days
+            to rotate once on its axis, while completing an orbit around the Sun in 225 Earth days.
+          </p>
+        </div>
+      </article>
+
+      <article class="trivia-item">
+        <img
+          src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='100' viewBox='0 0 150 100'%3E%3Crect width='150' height='100' fill='%231b6b7a'/%3E%3Crect x='45' y='25' width='60' height='50' rx='6' fill='%23f4f4f4'/%3E%3Ctext x='75' y='55' font-family='Arial' font-size='14' fill='%23065463' text-anchor='middle'%3EHISTORY%3C/text%3E%3C/svg%3E"
+          alt="Illustration representing World History trivia"
+          class="trivia-img"
+        >
+        <div>
+          <h3>World History</h3>
+          <p>
+            The University of Oxford is older than the Aztec Empire. Teaching at Oxford began
+            around 1096, whereas the founding of Tenochtitlan took place more than two centuries later in 1325.
+          </p>
+        </div>
+      </article>
+
+      <article class="trivia-item">
+        <img
+          src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='100' viewBox='0 0 150 100'%3E%3Crect width='150' height='100' fill='%230a4552'/%3E%3Cpolygon points='75,20 110,80 40,80' fill='%23f4f4f4'/%3E%3Ctext x='75' y='72' font-family='Arial' font-size='12' fill='%23065463' text-anchor='middle'%3EGEO%3C/text%3E%3C/svg%3E"
+          alt="Illustration representing World Geography trivia"
+          class="trivia-img"
+        >
+        <div>
+          <h3>World Geography</h3>
+          <p>
+            Mount Chimborazo in Ecuador is the farthest point from Earth's center due to the
+            equatorial bulge, even though Mount Everest has the highest elevation above sea level.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Розділ Categories -->
+    <section id="categories" class="section-categories">
+      <h2>Trivia Categories</h2>
+      <ul class="categories-list">
+        <li><a href="#scores">Science &amp; Space</a></li>
+        <li><a href="#scores">World History</a></li>
+        <li><a href="#scores">Geography</a></li>
+        <li><a href="#scores">Technology &amp; IT</a></li>
+        <li><a href="#scores">Literature &amp; Art</a></li>
+        <li><a href="#scores">Nature &amp; Biology</a></li>
+      </ul>
+    </section>
+
+    <!-- Таблиця результатів (Scores) -->
+    <section id="scores" class="section-scores">
+      <h2>Top Player Scores</h2>
+      <div class="table-wrapper">
+        <table class="scores-table">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Name</th>
+              <th>Score</th>
+              <th>Country</th>
+              <th>Category</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Olena Kovalenko</td>
+              <td>980</td>
+              <td>Ukraine</td>
+              <td>Technology &amp; IT</td>
+              <td>2026-11-20</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Liam O'Connor</td>
+              <td>945</td>
+              <td>Ireland</td>
+              <td>World History</td>
+              <td>2026-11-21</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Sofia Lindqvist</td>
+              <td>910</td>
+              <td>Sweden</td>
+              <td>Science &amp; Space</td>
+              <td>2026-11-22</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Taras Melnyk</td>
+              <td>890</td>
+              <td>Ukraine</td>
+              <td>Geography</td>
+              <td>2026-11-24</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Kenji Takahashi</td>
+              <td>865</td>
+              <td>Japan</td>
+              <td>Literature &amp; Art</td>
+              <td>2026-11-25</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Розділ Subscribe -->
+    <section id="subscribe" class="section-subscribe">
+      <h2>Daily Challenge</h2>
+      <p>Get a fresh brain-teasing question delivered every morning.</p>
+      <button type="button" class="btn-subscribe" aria-label="Subscribe to Puzzle of the Day">
+        Puzzle of the Day
+        <span class="sr-only"> — click to subscribe to daily trivia notifications</span>
+      </button>
+    </section>
+
+    <!-- Контактна форма (Contact) -->
+    <section id="contact" class="section-contact">
+      <h2>Contact Us</h2>
+      <p>Have a question or want to suggest a trivia fact? Send us a message using the form below.</p>
+      <form action="#" method="post" class="contact-form">
+        <label for="user-name">Your Name:</label>
+        <input type="text" id="user-name" name="name" placeholder="Enter your name" required>
+
+        <label for="user-email">Your Email:</label>
+        <input type="email" id="user-email" name="email" placeholder="Enter your email" required>
+
+        <label for="user-message">Message:</label>
+        <textarea id="user-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Футер -->
+  <footer class="site-footer">
+    <p>&copy; 2026 World Trivia Company. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
